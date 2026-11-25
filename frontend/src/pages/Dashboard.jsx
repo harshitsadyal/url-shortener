@@ -220,7 +220,7 @@ export const Dashboard = () => {
                     <div className="brand-group">
                         <Link to="/" className="brand-group">
                             <div className="brand-icon-box">
-                                <LogoIcon size={20} color="#ffffff" />
+                                <LogoIcon size={26} />
                             </div>
                             <span className="brand-name">
                                 url<span>2</span>Shot

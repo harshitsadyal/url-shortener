@@ -114,7 +114,7 @@ export const LandingPage = () => {
                     <div className="brand-group">
                         <Link to="/" className="brand-group">
                             <div className="brand-icon-box">
-                                <LogoIcon size={20} color="#ffffff" />
+                                <LogoIcon size={26} />
                             </div>
                             <span className="brand-name">
                                 url<span>2</span>Shot
@@ -605,8 +605,8 @@ export const LandingPage = () => {
                 <div className="footer-inner-content">
                     <div className="footer-top-row">
                         <div className="brand-group">
-                            <div className="brand-icon-box" style={{ width: '32px', height: '32px' }}>
-                                <LogoIcon size={18} color="#ffffff" />
+                            <div className="brand-icon-box" style={{ width: '34px', height: '34px' }}>
+                                <LogoIcon size={22} />
                             </div>
                             <span className="brand-name" style={{ fontSize: '1.3rem' }}>
                                 url<span>2</span>Shot
