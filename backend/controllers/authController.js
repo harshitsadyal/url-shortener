@@ -1,6 +1,8 @@
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
 // Helper function to sign JWT
 const generateToken = (id) => {
     return jwt.sign({ id }, process.env.JWT_SECRET || 'fallback_secret_key_12345', {
@@ -21,20 +23,25 @@ const register = async (req, res) => {
             return res.status(400).json({ error: 'Please provide name, email, and password' });
         }
 
+        const trimmedEmail = email.trim().toLowerCase();
+        if (!emailRegex.test(trimmedEmail)) {
+            return res.status(400).json({ error: 'Please enter a valid email address with @ and domain (e.g. user@gmail.com)' });
+        }
+
         if (password.length < 6) {
-            return res.status(400).json({ error: 'Password must be at least 6 characters' });
+            return res.status(400).json({ error: 'Password must be at least 6 characters long' });
         }
 
         // Check if user already exists
-        const userExists = await User.findOne({ email: email.toLowerCase() });
+        const userExists = await User.findOne({ email: trimmedEmail });
         if (userExists) {
             return res.status(400).json({ error: 'An account with this email already exists' });
         }
 
         // Create user
         const user = await User.create({
-            name,
-            email: email.toLowerCase(),
+            name: name.trim(),
+            email: trimmedEmail,
             password
         });
 
@@ -68,8 +75,13 @@ const login = async (req, res) => {
             return res.status(400).json({ error: 'Please enter email and password' });
         }
 
+        const trimmedEmail = email.trim().toLowerCase();
+        if (!emailRegex.test(trimmedEmail)) {
+            return res.status(400).json({ error: 'Please enter a valid email address (e.g. user@gmail.com)' });
+        }
+
         // Find user by email
-        const user = await User.findOne({ email: email.toLowerCase() });
+        const user = await User.findOne({ email: trimmedEmail });
         if (!user) {
             return res.status(401).json({ error: 'Invalid email or password' });
         }
