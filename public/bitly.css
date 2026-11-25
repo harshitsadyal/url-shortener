@@ -1,41 +1,41 @@
 /* ============================================================
-   Bitly-Style Modern High-Contrast Design System (Static Public)
+   Coffee-Style Modern High-Contrast Design System (Static Public)
    ============================================================ */
 
 :root {
-  --bitly-navy: #031f39;
-  --bitly-navy-dark: #02172b;
-  --bitly-navy-surface: #0a2744;
-  --bitly-navy-border: rgba(255, 255, 255, 0.12);
+  --bitly-navy: #1e140f;              /* Rich Roasted Dark Espresso */
+  --bitly-navy-dark: #130d09;         /* Dark French Roast Espresso */
+  --bitly-navy-surface: #2b1d16;
+  --bitly-navy-border: rgba(255, 245, 238, 0.12);
 
-  --bitly-orange: #ee6123;
-  --bitly-orange-hover: #d95318;
-  --bitly-orange-light: #fff5f0;
-  --bitly-orange-border: #fed7aa;
-  --bitly-orange-shadow: rgba(238, 97, 35, 0.35);
+  --bitly-orange: #c87a3e;            /* Warm Roasted Caramel */
+  --bitly-orange-hover: #b3662d;      /* Deep Golden Amber */
+  --bitly-orange-light: #fbf3ec;      /* Warm Milk Foam */
+  --bitly-orange-border: #f0cfb5;
+  --bitly-orange-shadow: rgba(200, 122, 62, 0.38);
 
-  --bitly-blue: #2a5bd7;
-  --bitly-blue-hover: #1e45a8;
-  --bitly-blue-light: #edf2fe;
-  --bitly-blue-border: #bfdbfe;
+  --bitly-blue: #96562c;              /* Roasted Hazelnut Cinnamon */
+  --bitly-blue-hover: #7b431e;
+  --bitly-blue-light: #f7ede5;
+  --bitly-blue-border: #e6cbba;
 
-  --bitly-bg-light: #f4f6fa;
+  --bitly-bg-light: #f7f3ee;          /* Warm Oat Milk Froth */
   --bitly-card-white: #ffffff;
-  --bitly-border-light: #e2e8f0;
+  --bitly-border-light: #e8ded6;
 
   --font-sans: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
 
-  --text-on-dark-heading: #ffffff;
-  --text-on-dark-sub: #cbd5e1;
-  --text-on-light-heading: #031f39;
-  --text-on-light-body: #475569;
-  --text-on-light-muted: #64748b;
+  --text-on-dark-heading: #fffdf9;
+  --text-on-dark-sub: #dfd4cc;
+  --text-on-light-heading: #1e140f;
+  --text-on-light-body: #54443c;
+  --text-on-light-muted: #7d6b61;
 
-  --success: #10b981;
-  --success-bg: #ecfdf5;
-  --success-border: #a7f3d0;
-  --danger: #ef4444;
+  --success: #16a34a;
+  --success-bg: #f0fdf4;
+  --success-border: #bbf7d0;
+  --danger: #dc2626;
   --danger-bg: #fef2f2;
   --danger-border: #fecaca;
 
@@ -118,13 +118,13 @@ input, select {
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--bitly-orange) 0%, #ff834f 100%);
+  background: linear-gradient(135deg, var(--bitly-orange) 0%, #e09459 100%);
   display: flex;
   align-items: center;
   justify-content: center;
   color: #ffffff;
   font-weight: 900;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   box-shadow: 0 4px 12px var(--bitly-orange-shadow);
 }
 
@@ -132,7 +132,7 @@ input, select {
   font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.03em;
-  color: #ffffff;
+  color: #fffdf9;
 }
 
 .brand-name span {
@@ -214,9 +214,9 @@ input, select {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(238, 97, 35, 0.15);
-  border: 1px solid rgba(238, 97, 35, 0.35);
-  color: #ff9d66;
+  background: rgba(200, 122, 62, 0.15);
+  border: 1px solid rgba(200, 122, 62, 0.35);
+  color: #f3b07e;
   font-size: 0.82rem;
   font-weight: 700;
   padding: 6px 16px;
@@ -227,14 +227,14 @@ input, select {
 .hero-title {
   font-size: clamp(2.4rem, 5.5vw, 4rem);
   font-weight: 900;
-  color: #ffffff !important;
+  color: #fffdf9 !important;
   letter-spacing: -0.035em;
   line-height: 1.12;
   margin-bottom: 20px;
 }
 
 .hero-title-accent {
-  background: linear-gradient(135deg, #ffffff 40%, #fed7aa 100%);
+  background: linear-gradient(135deg, #ffffff 40%, #f6cfb3 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -256,7 +256,7 @@ input, select {
 .shortener-elevated-card {
   background: #ffffff;
   border-radius: var(--radius-xl);
-  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.4);
   padding: 32px;
   text-align: left;
 }
@@ -301,8 +301,8 @@ input, select {
 }
 
 .input-field-group:focus-within {
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 4px rgba(42, 91, 215, 0.25);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 4px var(--bitly-orange-shadow);
 }
 
 .hero-url-input {
@@ -340,8 +340,8 @@ input, select {
 
 /* RESULT BOX */
 .instant-result-box {
-  background-color: #f8fafc;
-  border: 1.5px solid #dbeafe;
+  background-color: #faf6f2;
+  border: 1.5px solid var(--bitly-border-light);
   border-radius: var(--radius-md);
   padding: 18px 20px;
   margin-top: 18px;
@@ -373,7 +373,7 @@ input, select {
   border: 1px solid var(--bitly-border-light);
   border-radius: var(--radius-lg);
   padding: 36px 28px;
-  box-shadow: 0 4px 14px rgba(3, 31, 57, 0.06);
+  box-shadow: 0 4px 14px rgba(30, 20, 15, 0.06);
 }
 
 .feature-card-title {

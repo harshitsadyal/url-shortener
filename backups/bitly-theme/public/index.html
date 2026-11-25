@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>url2Shot - Fast URL Shortener & Analytics</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- ============================================== -->
+        <!--   HERO LANDING FRAME (Inspired by url-rename2) -->
+        <!-- ============================================== -->
+        <header class="hero-frame" id="home">
+            <!-- Navigation Bar -->
+            <nav class="navbar">
+                <a href="#home" class="logo">
+                    <span class="logo-text">url2Shot</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><button id="openLoginBtn" class="nav-btn">Login</button></li>
+                    <li><button id="openAboutBtn" class="nav-btn">About</button></li>
+                    <li><button id="openContactBtn" class="nav-btn">Contact</button></li>
+                </ul>
+            </nav>
+
+            <!-- Center Hero Content -->
+            <div class="hero-content">
+                <h1 class="hero-headline">Convert Your long url into short in just Seconds</h1>
+                <div class="hero-actions">
+                    <button id="heroGetStartedBtn" class="hero-cta-btn">
+                        <span>Get Started</span>
+                    </button>
+                </div>
+                <p class="hero-subtext">Free • Instant • Real-Time Clicks Tracking</p>
+            </div>
+        </header>
+
+        <!-- ============================================== -->
+        <!--             FEATURE HIGHLIGHT CARDS           -->
+        <!-- ============================================== -->
+        <section class="features-bar">
+            <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-text">
+                    <h3>Lightning Fast</h3>
+                    <p>Instant HTTP 302 redirects with zero delay</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">📊</div>
+                <div class="feature-text">
+                    <h3>Live Analytics</h3>
+                    <p>Monitor exact click counts on every link</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🛡️</div>
+                <div class="feature-text">
+                    <h3>Clean & Reliable</h3>
+                    <p>Permanent, easy-to-share compact URLs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================== -->
+        <!--          URL SHORTENER TOOL SECTION           -->
+        <!-- ============================================== -->
+        <main class="tool-section" id="shortener-section">
+            <div class="card shortener-card">
+                <div class="card-header">
+                    <h2>Shorten a Long Link</h2>
+                    <p>Paste any URL below to generate a compact, trackable link</p>
+                </div>
+
+                <form id="urlForm" class="shortener-form">
+                    <div class="input-wrapper">
+                        <span class="input-icon">🔗</span>
+                        <input 
+                            type="url" 
+                            id="urlInput" 
+                            placeholder="Paste your long link here (e.g., https://example.com/very/long/path)..." 
+                            required 
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="shortenBtn" class="btn primary-btn">
+                            <span>Shorten Link</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Feedback / Status Alerts -->
+                <div id="alertMessage" class="alert hidden"></div>
+
+                <!-- Shortened Result Card -->
+                <div id="resultCard" class="result-box hidden">
+                    <div class="result-header">
+                        <span class="badge success-badge">✓ Generated</span>
+                        <span class="result-title">Your shortened link is ready:</span>
+                    </div>
+                    <div class="result-link-group">
+                        <a id="shortUrlLink" href="#" target="_blank" rel="noopener noreferrer"></a>
+                        <div class="result-buttons">
+                            <button type="button" id="copyBtn" class="btn copy-btn">📋 Copy</button>
+                            <a id="visitBtn" href="#" target="_blank" class="btn visit-btn">↗ Open</a>
+                        </div>
+                    </div>
+                    <div class="result-meta">
+                        <span class="meta-label">Original Destination:</span>
+                        <span id="originalUrlDisplay" class="meta-url"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============================================== -->
+            <!--             SHORTENED LINKS HISTORY            -->
+            <!-- ============================================== -->
+            <section class="card history-card">
+                <div class="history-header">
+                    <div class="history-title-area">
+                        <h2>Your Shortened Links</h2>
+                        <span id="linkCountBadge" class="count-badge">0 Links</span>
+                    </div>
+                    <button id="refreshBtn" class="btn refresh-btn" title="Refresh list">
+                        <span>🔄 Refresh</span>
+                    </button>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Short Link</th>
+                                <th>Original URL</th>
+                                <th>Clicks</th>
+                                <th>Created</th>
+                                <th class="text-right">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="urlList">
+                            <!-- Dynamic rows injected via script.js -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Empty state placeholder -->
+                <div id="emptyState" class="empty-state hidden">
+                    <div class="empty-icon">📂</div>
+                    <p class="empty-title">No URLs shortened yet</p>
+                    <p class="empty-subtitle">Use the form above to generate your first short URL!</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- ============================================== -->
+        <!--                 FOOTER                         -->
+        <!-- ============================================== -->
+        <footer class="footer">
+            <p><strong>url2Shot</strong> • High Performance URL Shortener & Analytics</p>
+            <p class="footer-sub">Designed with a modern blue & white aesthetic • Ready for Evaluation</p>
+        </footer>
+    </div>
+
+    <!-- ============================================== -->
+    <!--            MODALS (Login, About, Contact)     -->
+    <!-- ============================================== -->
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Login to url2Shot</h3>
+                <button class="close-modal-btn" data-close="loginModal">&times;</button>
+            </div>
+            <form id="loginForm" class="modal-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" placeholder="student@college.edu" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn primary-btn full-width">Sign In</button>
+                <p class="form-note">Demo access: Enter any credentials to preview.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="aboutModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>About url2Shot</h3>
+                <button class="close-modal-btn" data-close="aboutModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>url2Shot</strong> is a clean, responsive, full-stack URL shortening service developed for college laboratory evaluation.</p>
+                <h4>Core Highlights:</h4>
+                <ul>
+                    <li><strong>Express.js Architecture:</strong> RESTful API routes handling <code>POST</code>, <code>GET</code>, and <code>DELETE</code>.</li>
+                    <li><strong>HTTP 302 Redirection:</strong> Instant redirects while reliably updating real-time click counters.</li>
+                    <li><strong>DOM Manipulation:</strong> Asynchronous <code>fetch()</code> API requests, dynamic table generation, and clipboard integration.</li>
+                    <li><strong>File-based Persistence:</strong> Links and analytics persisted across server restarts.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Contact & Support</h3>
+                <button class="close-modal-btn" data-close="contactModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Have questions or feedback about <strong>url2Shot</strong>?</p>
+                <div class="contact-card">
+                    <p>👨‍💻 <strong>Developer:</strong> Harshu</p>
+                    <p>🎓 <strong>Purpose:</strong> Backend & Web Tech College Evaluation Project</p>
+                    <p>⚡ <strong>Tech Stack:</strong> Node.js, Express, JavaScript, CSS3, HTML5</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

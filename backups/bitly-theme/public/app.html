@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>url2Shot - Workspace & URL Manager (Bitly Inspired)</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="app.css">
+</head>
+<body style="background-color: #f4f6fa;">
+    <!-- Top App Navigation -->
+    <header class="bitly-navbar">
+        <div class="navbar-container">
+            <div class="brand-group">
+                <a href="/" class="brand-group" style="text-decoration: none;">
+                    <div class="brand-icon-box">
+                        <span>b</span>
+                    </div>
+                    <span class="brand-name">
+                        url<span>2</span>Shot
+                    </span>
+                </a>
+                <span class="count-badge" style="margin-left: 10px;">Workspace</span>
+            </div>
+            <div class="nav-actions-right">
+                <a href="/" class="nav-text-btn">← Back to Home</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="app-container">
+        <!-- Main Workspace -->
+        <main class="app-main">
+            <!-- URL Shortener Input Card -->
+            <section class="card shortener-card">
+                <div class="card-header">
+                    <h2>Shorten a New URL</h2>
+                    <p>Enter any long link to get a fast, trackable short URL with real-time analytics.</p>
+                </div>
+
+                <form id="urlForm" class="shortener-form">
+                    <div class="input-wrapper">
+                        <span style="font-size: 1.2rem; color: #64748b;">🔗</span>
+                        <input 
+                            type="url" 
+                            id="urlInput" 
+                            placeholder="Paste your long link here (e.g., https://example.com/very/long/url)..." 
+                            required 
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="shortenBtn" class="primary-btn">
+                            <span>Shorten Link →</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Feedback / Status Alerts -->
+                <div id="alertMessage" class="card-alert-box card-alert-error" style="display: none; margin-top: 14px;"></div>
+
+                <!-- Shortened Result Box -->
+                <div id="resultCard" class="instant-result-box" style="display: none; margin-top: 18px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                        <span style="background: #ecfdf5; color: #065f46; font-size: 0.8rem; font-weight: 700; padding: 2px 10px; border-radius: 9999px; border: 1px solid #a7f3d0;">
+                            ✓ Short Link Generated
+                        </span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                        <a id="shortUrlLink" href="#" target="_blank" rel="noopener noreferrer" class="result-short-url-mono"></a>
+                        <div style="display: flex; gap: 8px;">
+                            <button type="button" id="copyBtn" class="primary-btn" style="padding: 8px 16px; font-size: 0.88rem;">
+                                📋 Copy
+                            </button>
+                            <a id="visitBtn" href="#" target="_blank" style="padding: 8px 14px; color: #2a5bd7; font-weight: 700; font-size: 0.88rem;">
+                                ↗ Open
+                            </a>
+                        </div>
+                    </div>
+                    <div style="margin-top: 8px; font-size: 0.85rem; color: #64748b; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                        Original: <span id="originalUrlDisplay"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Links History Section -->
+            <section class="card history-card">
+                <div class="history-header">
+                    <div class="history-title-group" style="display: flex; align-items: center;">
+                        <h2>Shortened Links</h2>
+                        <span id="linkCountBadge" class="count-badge">0 Links</span>
+                    </div>
+                    <button id="refreshBtn" class="btn-tool-outline" style="border: 1.5px solid #e2e8f0; padding: 8px 14px; border-radius: 8px; font-weight: 700; background: #ffffff;" title="Refresh links list">
+                        <span>🔄 Refresh</span>
+                    </button>
+                </div>
+
+                <div style="overflow-x: auto;">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Short Link</th>
+                                <th>Original URL</th>
+                                <th>Clicks</th>
+                                <th>Created</th>
+                                <th style="text-align: right;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="urlList">
+                            <!-- Dynamic rows injected via app.js -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Empty State -->
+                <div id="emptyState" style="text-align: center; padding: 48px 20px; display: none;">
+                    <div style="font-size: 2.5rem; margin-bottom: 8px;">🔗</div>
+                    <h3 style="color: #031f39; font-size: 1.2rem; margin-bottom: 6px;">No URLs shortened yet</h3>
+                    <p style="color: #64748b; font-size: 0.92rem;">Paste a link in the box above to generate your first short URL.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toastContainer" class="bitly-toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

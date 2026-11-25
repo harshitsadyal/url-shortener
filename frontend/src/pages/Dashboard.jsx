@@ -212,23 +212,23 @@ export const Dashboard = () => {
     return (
         <div className="dashboard-page-wrapper">
             {/* ============================================================ */}
-            {/*             TOP APP NAVIGATION (BITLY DEEP NAVY)             */}
+            {/*             TOP APP NAVIGATION (COFFEE ESPRESSO)             */}
             {/* ============================================================ */}
             <header className="bitly-navbar">
                 <div className="navbar-container">
                     <div className="brand-group">
                         <Link to="/" className="brand-group">
                             <div className="brand-icon-box">
-                                <span>b</span>
+                                <span>☕</span>
                             </div>
                             <span className="brand-name">
                                 url<span>2</span>Shot
                             </span>
                         </Link>
                         <span style={{
-                            background: 'rgba(42, 91, 215, 0.25)',
-                            color: '#93c5fd',
-                            border: '1px solid rgba(42, 91, 215, 0.4)',
+                            background: 'rgba(200, 122, 62, 0.25)',
+                            color: '#f3b07e',
+                            border: '1px solid rgba(200, 122, 62, 0.4)',
                             fontSize: '0.75rem',
                             fontWeight: '700',
                             padding: '3px 10px',
@@ -237,7 +237,7 @@ export const Dashboard = () => {
                             textTransform: 'uppercase',
                             letterSpacing: '0.04em'
                         }}>
-                            Workspace
+                            Coffee Workspace
                         </span>
                     </div>
 

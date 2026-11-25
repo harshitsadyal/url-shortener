@@ -106,14 +106,14 @@ export const LandingPage = () => {
     return (
         <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: '#f4f6fa' }}>
             {/* ============================================================ */}
-            {/*                     TOP NAVBAR (BITLY STYLE)                 */}
+            {/*                     TOP NAVBAR (COFFEE STYLE)                */}
             {/* ============================================================ */}
             <header className="bitly-navbar">
                 <div className="navbar-container">
                     <div className="brand-group">
                         <Link to="/" className="brand-group">
                             <div className="brand-icon-box">
-                                <span>b</span>
+                                <span>☕</span>
                             </div>
                             <span className="brand-name">
                                 url<span>2</span>Shot
@@ -185,17 +185,17 @@ export const LandingPage = () => {
 
                 <div className="hero-content">
                     <div className="hero-badge-pill">
-                        <span>⚡</span>
-                        <span>Enterprise Speed • High-Contrast Link Management</span>
+                        <span>☕</span>
+                        <span>Espresso Speed • Specialty Roasted Link Management</span>
                     </div>
 
                     <h1 className="hero-title">
-                        Build stronger digital connections.<br />
+                        Brew stronger digital connections.<br />
                         <span className="hero-title-accent">Shorten, share, and track every link in seconds.</span>
                     </h1>
 
                     <p className="hero-subtitle">
-                        Create clean, memorable short links and custom aliases with lightning-fast 302 redirects.
+                        Create clean, memorable short links and custom aliases with espresso-fast 302 redirects.
                         Track clicks in real-time, generate downloadable QR codes, and measure audience engagement.
                     </p>
 
@@ -605,7 +605,7 @@ export const LandingPage = () => {
                     <div className="footer-top-row">
                         <div className="brand-group">
                             <div className="brand-icon-box" style={{ width: '32px', height: '32px', fontSize: '1rem' }}>
-                                <span>b</span>
+                                <span>☕</span>
                             </div>
                             <span className="brand-name" style={{ fontSize: '1.3rem' }}>
                                 url<span>2</span>Shot

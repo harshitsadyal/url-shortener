@@ -1,63 +1,63 @@
 /* ============================================================
-   Bitly-Style Modern High-Contrast Design System
-   url2Shot - Full Frontend Redesign
+   Coffee-Style Modern High-Contrast Design System
+   url2Shot - Specialty Roasted Link Management
    ============================================================ */
 
 :root {
-  /* Primary Navy Palette */
-  --bitly-navy: #031f39;
-  --bitly-navy-dark: #02172b;
-  --bitly-navy-surface: #0a2744;
-  --bitly-navy-light: #0f355c;
-  --bitly-navy-border: rgba(255, 255, 255, 0.12);
+  /* Primary Espresso Palette */
+  --bitly-navy: #1e140f;              /* Rich Roasted Dark Espresso */
+  --bitly-navy-dark: #130d09;         /* Dark French Roast Espresso */
+  --bitly-navy-surface: #2b1d16;      /* Roasted Bean Surface */
+  --bitly-navy-light: #3a271e;        /* Medium Dark Roast */
+  --bitly-navy-border: rgba(255, 245, 238, 0.12);
 
-  /* Primary Accent: Bitly Vibrant Orange */
-  --bitly-orange: #ee6123;
-  --bitly-orange-hover: #d95318;
-  --bitly-orange-light: #fff5f0;
-  --bitly-orange-border: #fed7aa;
-  --bitly-orange-shadow: rgba(238, 97, 35, 0.35);
+  /* Primary Accent: Warm Caramel / Golden Crema */
+  --bitly-orange: #c87a3e;            /* Warm Roasted Caramel */
+  --bitly-orange-hover: #b3662d;      /* Deep Golden Amber */
+  --bitly-orange-light: #fbf3ec;      /* Warm Milk Foam */
+  --bitly-orange-border: #f0cfb5;     /* Soft Cinnamon Border */
+  --bitly-orange-shadow: rgba(200, 122, 62, 0.38);
 
-  /* Secondary Accent: Electric Royal Blue */
-  --bitly-blue: #2a5bd7;
-  --bitly-blue-hover: #1e45a8;
-  --bitly-blue-light: #edf2fe;
-  --bitly-blue-border: #bfdbfe;
-  --bitly-blue-shadow: rgba(42, 91, 215, 0.25);
+  /* Secondary Accent: Rich Hazelnut Mocha / Roasted Cinnamon */
+  --bitly-blue: #96562c;              /* Roasted Hazelnut Cinnamon */
+  --bitly-blue-hover: #7b431e;        /* Deep Hazelnut Roast */
+  --bitly-blue-light: #f7ede5;        /* Warm Almond Cream */
+  --bitly-blue-border: #e6cbba;
+  --bitly-blue-shadow: rgba(150, 86, 44, 0.25);
 
-  /* Contrast Surfaces */
-  --bitly-bg-light: #f4f6fa;
-  --bitly-card-white: #ffffff;
-  --bitly-border-light: #e2e8f0;
-  --bitly-border-hover: #cbd5e1;
+  /* Contrast Surfaces: Creamy Oat Milk & Pure White */
+  --bitly-bg-light: #f7f3ee;          /* Warm Oat Milk Froth */
+  --bitly-card-white: #ffffff;        /* Pure White */
+  --bitly-border-light: #e8ded6;      /* Soft Latte Border */
+  --bitly-border-hover: #d5c4b8;
 
   /* Typography */
   --font-sans: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
 
-  /* Strict Contrast: Navy Surfaces (Hero, Navbar, Footer) */
-  --text-on-dark-heading: #ffffff;
-  --text-on-dark-sub: #cbd5e1;
-  --text-on-dark-muted: #94a3b8;
+  /* Strict Contrast: Espresso Dark Surfaces */
+  --text-on-dark-heading: #fffdf9;    /* Warm Ivory Pure White */
+  --text-on-dark-sub: #dfd4cc;        /* Cream Slate */
+  --text-on-dark-muted: #ad9e94;
 
-  /* Strict Contrast: Light Surfaces (White Cards, #f4f6fa sections) */
-  --text-on-light-heading: #031f39;
-  --text-on-light-body: #475569;
-  --text-on-light-muted: #64748b;
+  /* Strict Contrast: Cream / White Surfaces */
+  --text-on-light-heading: #1e140f;   /* Dark Espresso */
+  --text-on-light-body: #54443c;      /* Roasted Mocha Slate */
+  --text-on-light-muted: #7d6b61;
 
   /* Status Colors */
-  --success: #10b981;
-  --success-bg: #ecfdf5;
-  --success-border: #a7f3d0;
-  --danger: #ef4444;
+  --success: #16a34a;
+  --success-bg: #f0fdf4;
+  --success-border: #bbf7d0;
+  --danger: #dc2626;
   --danger-bg: #fef2f2;
   --danger-border: #fecaca;
 
   /* Shadows */
-  --shadow-card: 0 10px 30px -5px rgba(3, 31, 57, 0.08), 0 0 0 1px rgba(226, 232, 240, 0.8);
-  --shadow-hero-card: 0 25px 60px -15px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.2);
-  --shadow-orange-btn: 0 8px 20px -4px rgba(238, 97, 35, 0.4);
-  --shadow-blue-btn: 0 8px 20px -4px rgba(42, 91, 215, 0.35);
+  --shadow-card: 0 10px 30px -5px rgba(30, 20, 15, 0.08), 0 0 0 1px rgba(232, 222, 214, 0.8);
+  --shadow-hero-card: 0 25px 60px -15px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 245, 238, 0.15);
+  --shadow-orange-btn: 0 8px 20px -4px rgba(200, 122, 62, 0.42);
+  --shadow-blue-btn: 0 8px 20px -4px rgba(150, 86, 44, 0.35);
 
   /* Radii */
   --radius-sm: 8px;
@@ -68,7 +68,7 @@
 }
 
 /* ============================================================
-   GLOBAL RESETS - ZERO CONFLICTING SELECTORS
+   GLOBAL RESETS
    ============================================================ */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -91,7 +91,6 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Typography Defaults */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sans);
   font-weight: 800;
@@ -172,7 +171,7 @@ input, select, textarea {
 }
 
 /* ============================================================
-   TOP NAVBAR (BITLY STYLE)
+   TOP NAVBAR (COFFEE STYLE)
    ============================================================ */
 .bitly-navbar {
   position: sticky;
@@ -206,13 +205,13 @@ input, select, textarea {
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--bitly-orange) 0%, #ff834f 100%);
+  background: linear-gradient(135deg, var(--bitly-orange) 0%, #e09459 100%);
   display: flex;
   align-items: center;
   justify-content: center;
   color: #ffffff;
   font-weight: 900;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   box-shadow: 0 4px 12px var(--bitly-orange-shadow);
 }
 
@@ -220,7 +219,7 @@ input, select, textarea {
   font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.03em;
-  color: #ffffff;
+  color: #fffdf9;
 }
 
 .brand-name span {
@@ -284,7 +283,7 @@ input, select, textarea {
 .nav-pill-orange:hover {
   background-color: var(--bitly-orange-hover);
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px -2px rgba(238, 97, 35, 0.5);
+  box-shadow: 0 10px 24px -2px rgba(200, 122, 62, 0.5);
 }
 
 .nav-user-chip {
@@ -317,7 +316,7 @@ input, select, textarea {
 }
 
 /* ============================================================
-   HERO SECTION (BITLY STYLE)
+   HERO SECTION (COFFEE ESPRESSO STYLE)
    ============================================================ */
 .hero-wrapper {
   position: relative;
@@ -326,7 +325,6 @@ input, select, textarea {
   overflow: hidden;
 }
 
-/* Subtle background accent grid & radial glow */
 .hero-grid-bg {
   position: absolute;
   inset: 0;
@@ -342,7 +340,7 @@ input, select, textarea {
   border-radius: 50%;
   filter: blur(100px);
   pointer-events: none;
-  opacity: 0.35;
+  opacity: 0.4;
 }
 
 .hero-glow-left {
@@ -350,7 +348,7 @@ input, select, textarea {
   left: -5%;
   width: 450px;
   height: 450px;
-  background: radial-gradient(circle, #2a5bd7 0%, transparent 70%);
+  background: radial-gradient(circle, #96562c 0%, transparent 70%);
 }
 
 .hero-glow-right {
@@ -358,7 +356,7 @@ input, select, textarea {
   right: -5%;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, #ee6123 0%, transparent 70%);
+  background: radial-gradient(circle, #c87a3e 0%, transparent 70%);
 }
 
 .hero-content {
@@ -373,9 +371,9 @@ input, select, textarea {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(238, 97, 35, 0.15);
-  border: 1px solid rgba(238, 97, 35, 0.35);
-  color: #ff9d66;
+  background: rgba(200, 122, 62, 0.15);
+  border: 1px solid rgba(200, 122, 62, 0.35);
+  color: #f3b07e;
   font-size: 0.82rem;
   font-weight: 700;
   padding: 6px 16px;
@@ -388,14 +386,14 @@ input, select, textarea {
 .hero-title {
   font-size: clamp(2.4rem, 5.5vw, 4rem);
   font-weight: 900;
-  color: #ffffff !important;
+  color: #fffdf9 !important;
   letter-spacing: -0.035em;
   line-height: 1.12;
   margin-bottom: 20px;
 }
 
 .hero-title-accent {
-  background: linear-gradient(135deg, #ffffff 40%, #fed7aa 100%);
+  background: linear-gradient(135deg, #ffffff 40%, #f6cfb3 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -425,7 +423,7 @@ input, select, textarea {
   box-shadow: var(--shadow-hero-card);
   padding: 32px;
   text-align: left;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 245, 238, 0.7);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -501,8 +499,8 @@ input, select, textarea {
 }
 
 .input-field-group:focus-within {
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 4px var(--bitly-blue-shadow);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 4px var(--bitly-orange-shadow);
 }
 
 .input-icon-prefix {
@@ -528,7 +526,7 @@ input, select, textarea {
 }
 
 .hero-url-input::placeholder {
-  color: #94a3b8;
+  color: #ad9e94;
 }
 
 /* Optional Custom Alias Row */
@@ -547,7 +545,7 @@ input, select, textarea {
 .alias-input-box {
   display: flex;
   align-items: center;
-  background-color: #f8fafc;
+  background-color: #faf6f2;
   border: 1.5px solid var(--bitly-border-light);
   border-radius: var(--radius-md);
   padding: 0 12px;
@@ -556,8 +554,8 @@ input, select, textarea {
 
 .alias-input-box:focus-within {
   background-color: #ffffff;
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 3px var(--bitly-blue-shadow);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 3px var(--bitly-orange-shadow);
 }
 
 .alias-domain-prefix {
@@ -579,11 +577,11 @@ input, select, textarea {
 }
 
 .alias-text-input::placeholder {
-  color: #94a3b8;
+  color: #ad9e94;
   font-weight: 400;
 }
 
-/* Orange Hero Action Button */
+/* Orange/Caramel Hero Action Button */
 .hero-submit-btn {
   display: flex;
   align-items: center;
@@ -604,7 +602,7 @@ input, select, textarea {
 .hero-submit-btn:hover:not(:disabled) {
   background-color: var(--bitly-orange-hover);
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px -4px rgba(238, 97, 35, 0.55);
+  box-shadow: 0 12px 28px -4px rgba(200, 122, 62, 0.55);
 }
 
 .hero-submit-btn:disabled {
@@ -614,8 +612,8 @@ input, select, textarea {
 
 /* Instant Result Box Inside Hero Card */
 .instant-result-box {
-  background-color: #f8fafc;
-  border: 1.5px solid #dbeafe;
+  background-color: #faf6f2;
+  border: 1.5px solid var(--bitly-border-light);
   border-radius: var(--radius-md);
   padding: 18px 20px;
   margin-top: 18px;
@@ -643,7 +641,7 @@ input, select, textarea {
   align-items: center;
   gap: 6px;
   background-color: var(--success-bg);
-  color: #065f46;
+  color: #166534;
   border: 1px solid var(--success-border);
   padding: 3px 10px;
   border-radius: var(--radius-pill);
@@ -713,7 +711,7 @@ input, select, textarea {
 
 .btn-copy-orange.copied {
   background-color: var(--success);
-  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.4);
 }
 
 .btn-qr-action {
@@ -753,7 +751,6 @@ input, select, textarea {
   background-color: var(--bitly-blue-light);
 }
 
-/* Card alert message */
 .card-alert-box {
   padding: 10px 14px;
   border-radius: var(--radius-sm);
@@ -771,7 +768,7 @@ input, select, textarea {
 }
 
 /* ============================================================
-   FEATURE & STATS SECTION (LIGHT BACKGROUND #f4f6fa)
+   FEATURE & STATS SECTION (COFFEE OAT MILK BACKGROUND)
    ============================================================ */
 .features-section {
   background-color: var(--bitly-bg-light);
@@ -792,8 +789,8 @@ input, select, textarea {
 
 .section-pill-tag {
   display: inline-block;
-  background-color: var(--bitly-blue-light);
-  color: var(--bitly-blue);
+  background-color: var(--bitly-orange-light);
+  color: var(--bitly-orange);
   font-size: 0.82rem;
   font-weight: 800;
   padding: 6px 14px;
@@ -844,8 +841,8 @@ input, select, textarea {
 
 .feature-box-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px -8px rgba(3, 31, 57, 0.12);
-  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -8px rgba(30, 20, 15, 0.12);
+  border-color: #d5c4b8;
 }
 
 .feature-icon-badge {
@@ -872,9 +869,9 @@ input, select, textarea {
 }
 
 .icon-badge-navy {
-  background-color: #f1f5f9;
+  background-color: #f7ede5;
   color: var(--bitly-navy);
-  border: 1px solid #cbd5e1;
+  border: 1px solid #e6cbba;
 }
 
 .feature-card-title {
@@ -895,13 +892,13 @@ input, select, textarea {
   background-color: var(--bitly-card-white);
   border-radius: var(--radius-xl);
   border: 1.5px solid var(--bitly-border-light);
-  box-shadow: 0 20px 48px -12px rgba(3, 31, 57, 0.1);
+  box-shadow: 0 20px 48px -12px rgba(30, 20, 15, 0.1);
   overflow: hidden;
   margin-top: 24px;
 }
 
 .dashboard-preview-header {
-  background-color: #f8fafc;
+  background-color: #faf6f2;
   border-bottom: 1px solid var(--bitly-border-light);
   padding: 16px 24px;
   display: flex;
@@ -920,9 +917,9 @@ input, select, textarea {
   border-radius: 50%;
 }
 
-.dot-red { background: #ef4444; }
-.dot-yellow { background: #f59e0b; }
-.dot-green { background: #10b981; }
+.dot-red { background: #dc2626; }
+.dot-yellow { background: #d97706; }
+.dot-green { background: #16a34a; }
 
 .preview-title-bar {
   font-size: 0.85rem;
@@ -946,7 +943,7 @@ input, select, textarea {
   border-radius: var(--radius-lg);
   padding: 28px;
   margin-top: 40px;
-  color: #ffffff;
+  color: #fffdf9;
 }
 
 @media (max-width: 768px) {
@@ -1051,8 +1048,8 @@ input, select, textarea {
 }
 
 .dash-input-wrapper:focus-within {
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 3px var(--bitly-blue-shadow);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 3px var(--bitly-orange-shadow);
 }
 
 .dash-input-icon {
@@ -1091,7 +1088,7 @@ input, select, textarea {
 .btn-shorten-orange:hover:not(:disabled) {
   background-color: var(--bitly-orange-hover);
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px -2px rgba(238, 97, 35, 0.5);
+  box-shadow: 0 10px 24px -2px rgba(200, 122, 62, 0.5);
 }
 
 .btn-shorten-orange:disabled {
@@ -1137,8 +1134,8 @@ input, select, textarea {
 }
 
 .option-select-box:focus {
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 3px var(--bitly-blue-shadow);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 3px var(--bitly-orange-shadow);
 }
 
 /* Links Management Section */
@@ -1169,8 +1166,8 @@ input, select, textarea {
 }
 
 .link-counter-pill {
-  background-color: var(--bitly-blue-light);
-  color: var(--bitly-blue);
+  background-color: var(--bitly-orange-light);
+  color: var(--bitly-orange);
   font-size: 0.82rem;
   font-weight: 800;
   padding: 4px 12px;
@@ -1197,8 +1194,8 @@ input, select, textarea {
 }
 
 .links-filter-input:focus {
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 3px var(--bitly-blue-shadow);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 3px var(--bitly-orange-shadow);
 }
 
 .btn-tool-outline {
@@ -1217,7 +1214,7 @@ input, select, textarea {
 
 .btn-tool-outline:hover {
   border-color: var(--bitly-navy);
-  background-color: #f8fafc;
+  background-color: #faf6f2;
 }
 
 /* Links Cards List */
@@ -1232,7 +1229,7 @@ input, select, textarea {
   border: 1px solid var(--bitly-border-light);
   border-radius: var(--radius-lg);
   padding: 24px;
-  box-shadow: 0 2px 8px rgba(3, 31, 57, 0.04);
+  box-shadow: 0 2px 8px rgba(30, 20, 15, 0.04);
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1240,8 +1237,8 @@ input, select, textarea {
 }
 
 .link-item-card:hover {
-  border-color: #cbd5e1;
-  box-shadow: 0 8px 24px -4px rgba(3, 31, 57, 0.08);
+  border-color: #d5c4b8;
+  box-shadow: 0 8px 24px -4px rgba(30, 20, 15, 0.08);
 }
 
 .link-card-main {
@@ -1305,7 +1302,7 @@ input, select, textarea {
   gap: 16px;
   flex-wrap: wrap;
   padding-top: 10px;
-  border-top: 1px solid #f1f5f9;
+  border-top: 1px solid #f2ebe3;
   font-size: 0.84rem;
   color: var(--text-on-light-muted);
 }
@@ -1314,8 +1311,8 @@ input, select, textarea {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background-color: var(--bitly-blue-light);
-  color: var(--bitly-blue);
+  background-color: var(--bitly-orange-light);
+  color: var(--bitly-orange);
   font-weight: 700;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
@@ -1325,7 +1322,7 @@ input, select, textarea {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background-color: #f1f5f9;
+  background-color: #faf6f2;
   color: var(--bitly-navy);
   font-weight: 600;
   padding: 3px 8px;
@@ -1355,8 +1352,8 @@ input, select, textarea {
 }
 
 .btn-card-action:hover {
-  border-color: #cbd5e1;
-  background-color: #f8fafc;
+  border-color: #d5c4b8;
+  background-color: #faf6f2;
 }
 
 .btn-card-action.btn-copy-card {
@@ -1366,12 +1363,12 @@ input, select, textarea {
 }
 
 .btn-card-action.btn-copy-card:hover {
-  background-color: #ffe6db;
+  background-color: #f7e3d2;
 }
 
 .btn-card-action.btn-copy-card.copied {
   background-color: var(--success-bg);
-  color: #065f46;
+  color: #166534;
   border-color: var(--success-border);
 }
 
@@ -1382,7 +1379,7 @@ input, select, textarea {
 }
 
 .btn-card-action.btn-qr-card:hover {
-  background-color: #dbeafe;
+  background-color: #faede4;
 }
 
 .btn-card-action.btn-delete-card {
@@ -1410,7 +1407,7 @@ input, select, textarea {
 
 .empty-state-icon {
   font-size: 3rem;
-  color: #94a3b8;
+  color: #ad9e94;
   margin-bottom: 4px;
 }
 
@@ -1427,12 +1424,12 @@ input, select, textarea {
 }
 
 /* ============================================================
-   MODALS SYSTEM (HIGH CONTRAST BITLY STYLE)
+   MODALS SYSTEM
    ============================================================ */
 .modal-overlay-backdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(3, 31, 57, 0.7);
+  background-color: rgba(30, 20, 15, 0.75);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   z-index: 999;
@@ -1446,7 +1443,7 @@ input, select, textarea {
 .modal-dialog-card {
   background-color: #ffffff;
   border-radius: var(--radius-xl);
-  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.4);
   width: 100%;
   max-width: 480px;
   padding: 32px;
@@ -1474,7 +1471,7 @@ input, select, textarea {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #f1f5f9;
+  background: #f7ede5;
   color: var(--bitly-navy);
   font-size: 1.3rem;
   display: flex;
@@ -1485,14 +1482,13 @@ input, select, textarea {
 }
 
 .modal-close-icon-btn:hover {
-  background: #e2e8f0;
-  color: #000000;
+  background: #e6cbba;
 }
 
 .modal-tab-toggle {
   display: flex;
   gap: 8px;
-  background-color: #f1f5f9;
+  background-color: #faf6f2;
   padding: 4px;
   border-radius: var(--radius-md);
   margin-bottom: 20px;
@@ -1541,8 +1537,8 @@ input, select, textarea {
 }
 
 .modal-form-input:focus {
-  border-color: var(--bitly-blue);
-  box-shadow: 0 0 0 3px var(--bitly-blue-shadow);
+  border-color: var(--bitly-orange);
+  box-shadow: 0 0 0 3px var(--bitly-orange-shadow);
 }
 
 .btn-modal-orange {
@@ -1582,13 +1578,13 @@ input, select, textarea {
   align-items: center;
   gap: 12px;
   background-color: var(--bitly-navy);
-  color: #ffffff;
+  color: #fffdf9;
   padding: 14px 20px;
   border-radius: var(--radius-pill);
-  box-shadow: 0 14px 35px -5px rgba(3, 31, 57, 0.35);
+  box-shadow: 0 14px 35px -5px rgba(30, 20, 15, 0.45);
   font-size: 0.92rem;
   font-weight: 600;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 245, 238, 0.15);
   animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -1618,7 +1614,7 @@ input, select, textarea {
 }
 
 /* ============================================================
-   FOOTER (BITLY DARK STYLE)
+   FOOTER (COFFEE ESPRESSO STYLE)
    ============================================================ */
 .bitly-footer-dark {
   background-color: var(--bitly-navy-dark);
@@ -1662,7 +1658,7 @@ input, select, textarea {
 }
 
 .footer-bottom-copy {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(255, 245, 238, 0.08);
   padding-top: 24px;
   display: flex;
   align-items: center;
