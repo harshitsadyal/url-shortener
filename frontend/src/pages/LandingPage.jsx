@@ -6,6 +6,7 @@ import { AuthModal } from '../components/AuthModal';
 import { AboutModal, ContactModal } from '../components/InfoModals';
 import { QrModal } from '../components/QrModal';
 import { Toast } from '../components/Toast';
+import { LogoIcon } from '../components/LogoIcon';
 import '../styles/landing.css';
 
 export const LandingPage = () => {
@@ -113,7 +114,7 @@ export const LandingPage = () => {
                     <div className="brand-group">
                         <Link to="/" className="brand-group">
                             <div className="brand-icon-box">
-                                <span>☕</span>
+                                <LogoIcon size={20} color="#ffffff" />
                             </div>
                             <span className="brand-name">
                                 url<span>2</span>Shot
@@ -185,12 +186,12 @@ export const LandingPage = () => {
 
                 <div className="hero-content">
                     <div className="hero-badge-pill">
-                        <span>☕</span>
-                        <span>Espresso Speed • Specialty Roasted Link Management</span>
+                        <span>⚡</span>
+                        <span>Next-Gen URL Redirection & Link Management</span>
                     </div>
 
                     <h1 className="hero-title">
-                        Brew stronger digital connections.<br />
+                        Build stronger digital connections.<br />
                         <span className="hero-title-accent">Shorten, share, and track every link in seconds.</span>
                     </h1>
 
@@ -604,8 +605,8 @@ export const LandingPage = () => {
                 <div className="footer-inner-content">
                     <div className="footer-top-row">
                         <div className="brand-group">
-                            <div className="brand-icon-box" style={{ width: '32px', height: '32px', fontSize: '1rem' }}>
-                                <span>☕</span>
+                            <div className="brand-icon-box" style={{ width: '32px', height: '32px' }}>
+                                <LogoIcon size={18} color="#ffffff" />
                             </div>
                             <span className="brand-name" style={{ fontSize: '1.3rem' }}>
                                 url<span>2</span>Shot

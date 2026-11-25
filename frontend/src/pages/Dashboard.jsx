@@ -5,6 +5,7 @@ import { api } from '../services/api';
 import { QrModal } from '../components/QrModal';
 import { AuthModal } from '../components/AuthModal';
 import { Toast } from '../components/Toast';
+import { LogoIcon } from '../components/LogoIcon';
 import '../styles/app.css';
 
 export const Dashboard = () => {
@@ -219,7 +220,7 @@ export const Dashboard = () => {
                     <div className="brand-group">
                         <Link to="/" className="brand-group">
                             <div className="brand-icon-box">
-                                <span>☕</span>
+                                <LogoIcon size={20} color="#ffffff" />
                             </div>
                             <span className="brand-name">
                                 url<span>2</span>Shot
@@ -237,7 +238,7 @@ export const Dashboard = () => {
                             textTransform: 'uppercase',
                             letterSpacing: '0.04em'
                         }}>
-                            Coffee Workspace
+                            Workspace
                         </span>
                     </div>
 
