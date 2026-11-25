@@ -1,0 +1,118 @@
+/* App Dashboard Stylesheet - Bitly Theme */
+@import './bitly.css';
+
+.app-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 32px 24px 72px 24px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid var(--bitly-border-light);
+    border-radius: var(--radius-xl);
+    padding: 32px;
+    box-shadow: 0 4px 14px rgba(3, 31, 57, 0.06);
+    margin-bottom: 24px;
+}
+
+.card-header h2 {
+    font-size: 1.6rem;
+    color: var(--bitly-navy) !important;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.card-header p {
+    color: var(--text-on-light-body);
+}
+
+.shortener-form .input-wrapper {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background: #ffffff;
+    border: 2px solid var(--bitly-border-light);
+    border-radius: var(--radius-md);
+    padding: 4px 16px;
+    margin-top: 16px;
+}
+
+.shortener-form .input-wrapper:focus-within {
+    border-color: var(--bitly-blue);
+    box-shadow: 0 0 0 3px rgba(42, 91, 215, 0.25);
+}
+
+.shortener-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    padding: 12px 0;
+    color: var(--bitly-navy);
+}
+
+.primary-btn {
+    background-color: var(--bitly-orange);
+    color: #ffffff !important;
+    font-weight: 800;
+    padding: 12px 24px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    box-shadow: 0 4px 14px var(--bitly-orange-shadow);
+}
+
+.primary-btn:hover {
+    background-color: var(--bitly-orange-hover);
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.history-title-group h2 {
+    color: var(--bitly-navy) !important;
+    font-weight: 800;
+}
+
+.count-badge {
+    background: var(--bitly-blue-light);
+    color: var(--bitly-blue);
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    font-size: 0.85rem;
+    margin-left: 8px;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table th {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid var(--bitly-border-light);
+    color: var(--bitly-navy);
+    font-weight: 700;
+}
+
+.history-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--bitly-border-light);
+    color: var(--text-on-light-body);
+}
+
+.history-table td a {
+    color: var(--bitly-blue);
+    font-family: var(--font-mono);
+    font-weight: 700;
+}
+
+.history-table td a:hover {
+    text-decoration: underline;
+}

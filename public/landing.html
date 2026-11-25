@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>url2Shot - Build Stronger Digital Connections (Bitly Inspired)</title>
+    <!-- Google Fonts: Inter, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <!-- ============================================== -->
+    <!--                  HEADER NAVBAR                 -->
+    <!-- ============================================== -->
+    <header class="bitly-navbar">
+        <div class="navbar-container">
+            <div class="brand-group">
+                <a href="/" class="brand-group" style="text-decoration: none;">
+                    <div class="brand-icon-box">
+                        <span>b</span>
+                    </div>
+                    <span class="brand-name">
+                        url<span>2</span>Shot
+                    </span>
+                </a>
+            </div>
+
+            <nav class="nav-center-menu">
+                <ul class="nav-links-center">
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#how-it-works" class="nav-link">How it Works</a></li>
+                    <li><a href="#analytics" class="nav-link">Analytics</a></li>
+                    <li><button id="openAboutBtn" class="nav-link" style="background: none;">About</button></li>
+                    <li><button id="openContactBtn" class="nav-link" style="background: none;">Contact</button></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions-right">
+                <button id="openLoginBtn" class="nav-text-btn">Log in</button>
+                <a href="/app" class="nav-pill-orange">
+                    <span>Sign up Free</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================== -->
+    <!--                   HERO SECTION                 -->
+    <!-- ============================================== -->
+    <section class="hero-wrapper">
+        <div class="hero-content">
+            <div class="hero-badge-pill">
+                <span>⚡</span>
+                <span>Bitly-Grade High Performance URL Shortener</span>
+            </div>
+
+            <h1 class="hero-title">
+                Build stronger digital connections.<br>
+                <span class="hero-title-accent">Shorten, share, and track every link in seconds.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Create clean, memorable short links and custom aliases with lightning-fast 302 redirects.
+                Track clicks in real-time, generate instant QR codes, and measure audience engagement.
+            </p>
+
+            <!-- ============================================== -->
+            <!--   EMBEDDED INTERACTIVE SHORTENER CARD (CENTER) -->
+            <!-- ============================================== -->
+            <div class="hero-card-container" id="demo">
+                <div class="shortener-elevated-card">
+                    <div class="shortener-tabs">
+                        <button type="button" class="shortener-tab-btn active">
+                            <span>🔗</span>
+                            <span>Short link</span>
+                        </button>
+                        <button type="button" class="shortener-tab-btn">
+                            <span>✨</span>
+                            <span>Custom alias</span>
+                        </button>
+                        <button type="button" class="shortener-tab-btn">
+                            <span>📱</span>
+                            <span>QR Code</span>
+                        </button>
+                    </div>
+
+                    <form id="inlineShortenForm" class="shortener-card-form">
+                        <div class="input-field-group">
+                            <span style="padding-left: 16px; padding-right: 8px; color: #64748b; font-size: 1.15rem;">🔗</span>
+                            <input 
+                                type="url" 
+                                id="inlineUrlInput" 
+                                class="hero-url-input"
+                                placeholder="Paste your long link here (e.g. https://github.com/expressjs/express)..." 
+                                required
+                            >
+                        </div>
+
+                        <button type="submit" id="inlineShortenBtn" class="hero-submit-btn">
+                            <span>Get your link for free →</span>
+                        </button>
+                    </form>
+
+                    <!-- Feedback Alert -->
+                    <div id="inlineAlert" class="card-alert-box card-alert-error" style="display: none; margin-top: 14px;"></div>
+
+                    <!-- Instant Result Box -->
+                    <div id="inlineResult" class="instant-result-box" style="display: none;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                            <span style="background: #ecfdf5; color: #065f46; font-size: 0.8rem; font-weight: 700; padding: 2px 10px; border-radius: 9999px; border: 1px solid #a7f3d0;">
+                                ✓ Short Link Ready
+                            </span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                            <a id="inlineShortUrlLink" href="#" target="_blank" class="result-short-url-mono"></a>
+                            <div style="display: flex; gap: 8px;">
+                                <button type="button" id="inlineCopyBtn" class="nav-pill-orange" style="padding: 8px 16px; font-size: 0.88rem;">
+                                    📋 Copy
+                                </button>
+                                <a id="inlineOpenBtn" href="#" target="_blank" style="padding: 8px 14px; color: #2a5bd7; font-weight: 700; font-size: 0.88rem;">
+                                    ↗ Visit
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!--                 FEATURES SECTION               -->
+    <!-- ============================================== -->
+    <section class="features-section" id="features">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; max-width: 680px; margin: 0 auto 56px auto;">
+                <span style="background: #edf2fe; color: #2a5bd7; font-weight: 800; font-size: 0.82rem; padding: 6px 14px; border-radius: 9999px; text-transform: uppercase;">
+                    Features
+                </span>
+                <h2 style="font-size: 2.5rem; color: #031f39; margin-top: 14px; margin-bottom: 12px;">
+                    Built for Speed, Simplicity & Evaluation
+                </h2>
+                <p style="color: #475569; font-size: 1.05rem;">
+                    Everything you need to create, brand, and track high-impact links.
+                </p>
+            </div>
+            
+            <div class="features-grid-3col">
+                <div class="feature-box-card">
+                    <div style="font-size: 1.8rem; margin-bottom: 16px;">⚡</div>
+                    <h3 class="feature-card-title">HTTP 302 Redirection</h3>
+                    <p class="feature-card-desc">Engineered with Express.js router for near-instant redirection with zero delay or middleware bottlenecks.</p>
+                </div>
+                <div class="feature-box-card">
+                    <div style="font-size: 1.8rem; margin-bottom: 16px;">📈</div>
+                    <h3 class="feature-card-title">Dynamic Click Tracking</h3>
+                    <p class="feature-card-desc">Every time a visitor uses your short link, click counters increment and persist in real time.</p>
+                </div>
+                <div class="feature-box-card">
+                    <div style="font-size: 1.8rem; margin-bottom: 16px;">📱</div>
+                    <h3 class="feature-card-title">Instant QR Codes</h3>
+                    <p class="feature-card-desc">Generate instant downloadable QR codes for print, marketing campaigns, and presentations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bitly-footer-dark">
+        <div style="max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+            <div class="brand-group">
+                <div class="brand-icon-box" style="width: 30px; height: 30px; font-size: 1rem;">
+                    <span>b</span>
+                </div>
+                <span class="brand-name" style="font-size: 1.25rem;">
+                    url<span>2</span>Shot
+                </span>
+            </div>
+            <p style="font-size: 0.9rem; color: #cbd5e1;">© 2026 url2Shot • Modern High-Contrast MERN URL Shortener</p>
+            <div style="display: flex; gap: 20px;">
+                <a href="/app" style="color: #cbd5e1;">Dashboard</a>
+                <a href="#features" style="color: #cbd5e1;">Features</a>
+                <button class="footer-btn" id="footerAboutBtn" style="color: #cbd5e1; background: none;">About</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="loginModal" class="modal-overlay-backdrop" style="display: none;">
+        <div class="modal-dialog-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h3 style="color: #031f39; font-size: 1.4rem;">Log in to url2Shot</h3>
+                <button class="close-modal-btn" data-close="loginModal" style="font-size: 1.5rem; color: #031f39;">&times;</button>
+            </div>
+            <form id="loginForm" style="display: flex; flex-direction: column; gap: 14px;">
+                <div>
+                    <label style="font-size: 0.88rem; font-weight: 700; color: #031f39;">Email Address</label>
+                    <input type="email" required style="width: 100%; padding: 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; margin-top: 4px;" placeholder="user@example.com">
+                </div>
+                <div>
+                    <label style="font-size: 0.88rem; font-weight: 700; color: #031f39;">Password</label>
+                    <input type="password" required style="width: 100%; padding: 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; margin-top: 4px;" placeholder="••••••••">
+                </div>
+                <button type="submit" class="hero-submit-btn" style="margin-top: 8px; padding: 12px;">Log In →</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="aboutModal" class="modal-overlay-backdrop" style="display: none;">
+        <div class="modal-dialog-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                <h3 style="color: #031f39; font-size: 1.4rem;">About url2Shot</h3>
+                <button class="close-modal-btn" data-close="aboutModal" style="font-size: 1.5rem; color: #031f39;">&times;</button>
+            </div>
+            <p style="color: #475569; line-height: 1.6;">
+                <strong>url2Shot</strong> is an enterprise-grade URL shortener inspired by Bitly's modern, high-contrast design system with real-time click tracking and instant QR codes.
+            </p>
+        </div>
+    </div>
+
+    <div id="contactModal" class="modal-overlay-backdrop" style="display: none;">
+        <div class="modal-dialog-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                <h3 style="color: #031f39; font-size: 1.4rem;">Contact</h3>
+                <button class="close-modal-btn" data-close="contactModal" style="font-size: 1.5rem; color: #031f39;">&times;</button>
+            </div>
+            <p style="color: #475569;">Developer: Harshu • Full-Stack URL Shortener (Evaluation 2)</p>
+        </div>
+    </div>
+
+    <div id="toastContainer" class="bitly-toast-container"></div>
+    <script src="landing.js"></script>
+</body>
+</html>
